@@ -1,0 +1,34 @@
+.column-docklingua {
+	width: 110px;
+}
+
+.docklingua-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	min-height: 24px;
+	padding: 0 4px;
+	font-size: 12px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.docklingua-link .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+}
+
+.docklingua-link.is-update {
+	color: #8a4b00;
+}
+
+.docklingua-link:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 1px;
+	box-shadow: none;
+}
+
+#docklingua-translations input {
+	max-width: 400px;
+}

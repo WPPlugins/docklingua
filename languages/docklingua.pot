@@ -1,0 +1,1202 @@
+# Copyright (C) 2026 Dock
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DockLingua 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/docklingua\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T12:48:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: docklingua\n"
+
+#. Plugin Name of the plugin
+#: docklingua.php
+msgid "DockLingua"
+msgstr ""
+
+#. Author URI of the plugin
+#: docklingua.php
+msgid "https://dock.eu"
+msgstr ""
+
+#. Description of the plugin
+#: docklingua.php
+msgid "Multilingual content, strings, URLs and WooCommerce in one plugin, with a one-click migration from your current translation plugins."
+msgstr ""
+
+#. Author of the plugin
+#: docklingua.php
+msgid "Dock"
+msgstr ""
+
+#: src/Admin/Content/LanguageMenu.php:50
+msgid "All languages"
+msgstr ""
+
+#: src/Admin/Content/LanguageMenu.php:55
+msgid "Language of the content:"
+msgstr ""
+
+#: src/Admin/Content/ListColumns.php:64
+#: src/Admin/Content/TermFields.php:51
+#: src/Admin/Content/TranslationsBox.php:66
+msgid "Translations"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Content/TermFields.php:66
+#, php-format
+msgid "Name in %s"
+msgstr ""
+
+#: src/Admin/Content/TranslatePostAction.php:54
+msgid "You are not allowed to translate this content."
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Content/TranslationLinks.php:75
+#, php-format
+msgid "Add translation: %s"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Content/TranslationLinks.php:77
+#, php-format
+msgid "Edit translation, the original has changed: %s"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Content/TranslationLinks.php:79
+#, php-format
+msgid "Edit translation: %s"
+msgstr ""
+
+#: src/Admin/Content/TranslationsBox.php:44
+#: src/Admin/Screens/LanguagesScreen.php:111
+#: src/Frontend/LanguageSwitcher.php:104
+#: src/Integrations/WooCommerce/OrderLanguage.php:87
+msgid "Language"
+msgstr ""
+
+#: src/Admin/Content/TranslationsBox.php:55
+msgid "Written in"
+msgstr ""
+
+#: src/Admin/Content/TranslationsBox.php:68
+msgid "Save a draft to add translations."
+msgstr ""
+
+#: src/Admin/Content/TranslationsBox.php:96
+msgid "Keep as a copy of the original"
+msgstr ""
+
+#: src/Admin/Content/TranslationsBox.php:97
+msgid "Every change of the original replaces the content here."
+msgstr ""
+
+#: src/Admin/Pagination.php:27
+msgid "Previous"
+msgstr ""
+
+#: src/Admin/Pagination.php:28
+msgid "Next"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:46
+msgid "Content"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:58
+msgid "Content types"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:59
+msgid "Categories, tags and other groups"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:61
+msgid "Save content settings"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:77
+msgid "The content settings were saved."
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:89
+msgid "Name"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:89
+msgid "Translation"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Screens/ContentScreen.php:93
+#, php-format
+msgid "Address in %s"
+msgstr ""
+
+#. translators: %s: name of a content type.
+#: src/Admin/Screens/ContentScreen.php:100
+#, php-format
+msgid "Translation of: %s"
+msgstr ""
+
+#. translators: 1: name of a content type, 2: name of a language.
+#: src/Admin/Screens/ContentScreen.php:135
+#, php-format
+msgid "Address of %1$s in %2$s"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:141
+msgid "Shared with the original"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:141
+msgid "When the original is saved, its translations get the same:"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:156
+#: src/Admin/Screens/FieldsScreen.php:101
+#: src/Integrations/Acf/AcfFields.php:159
+msgid "Translate"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:157
+msgid "Translate, show the original when missing"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:158
+msgid "Same in every language"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:168
+msgid "Publication date"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:169
+msgid "Categories and tags"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:170
+msgid "Parent page"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:171
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:172
+msgid "Template"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:173
+msgid "Post format"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:174
+msgid "Comments on or off"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:175
+msgid "Pings on or off"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:176
+msgid "Sticking to the front page"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:177
+msgid "Password"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:178
+msgid "Private status"
+msgstr ""
+
+#: src/Admin/Screens/ContentScreen.php:179
+msgid "Moving to the trash and back"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:35
+msgid "Custom fields"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:50
+msgid "Custom fields of posts, pages and products"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:50
+msgid "Prices, dates and images are usually copied, texts are translated. Rules of themes and plugins that ship them are already applied."
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:55
+msgid "Field name"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:57
+msgid "Search"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:61
+msgid "No fields found."
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:68
+msgid "Field"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:68
+#: src/Integrations/Acf/AcfFields.php:153
+msgid "In translations"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:71
+msgid "Pages of custom fields"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:72
+msgid "Save rules on this page"
+msgstr ""
+
+#. translators: %d: number of changed rules.
+#: src/Admin/Screens/FieldsScreen.php:92
+#, php-format
+msgid "%d rule was changed."
+msgid_plural "%d rules were changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screens/FieldsScreen.php:99
+msgid "Same as in the original"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:100
+msgid "Copy once, then edit separately"
+msgstr ""
+
+#: src/Admin/Screens/FieldsScreen.php:102
+msgid "Do not copy"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:37
+#: src/Migration/Polylang/Steps/LanguagesStep.php:30
+#: src/Migration/Wpml/Steps/LanguagesStep.php:32
+msgid "Languages"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:50
+msgid "Save languages"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:94
+msgid "The languages were saved."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:100
+msgid "Choose your languages"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:100
+msgid "Existing content will be treated as written in the main language. You can add more languages later."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:101
+#: src/Admin/Screens/LanguagesScreen.php:113
+msgid "Main language"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:102
+msgid "First language to translate into"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:110
+msgid "Languages of this site"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:112
+msgid "Address"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:114
+msgid "Hidden"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:115
+msgid "Remove"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Screens/LanguagesScreen.php:130
+#, php-format
+msgid "Make %s the main language"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Screens/LanguagesScreen.php:133
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Screens/LanguagesScreen.php:136
+#, php-format
+msgid "Hide %s from visitors"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:140
+msgid "Only people who work on the content see a hidden language. Content in a removed language stays in the database, but visitors no longer see it."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:141
+msgid "Add a language"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:142
+msgid "Addresses and behaviour"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:159
+msgid "Choose…"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:176
+msgid "Show the main language in addresses"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:176
+msgid "Changing this changes the address of every page in the main language."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:177
+msgid "Use translated parts of addresses"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:177
+msgid "For example /events/ instead of /wydarzenia/. You set them for each content type."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:178
+msgid "Tell search engines about translations"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:178
+msgid "Adds hreflang links to every page that has a translation."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:179
+msgid "Skip empty archives in other languages"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:179
+msgid "Category, tag and archive pages link only to the languages in which they list something."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:180
+msgid "Hide languages without a translation in the switcher"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:180
+msgid "When off, such languages lead to the home page."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:181
+msgid "Keep content in its own language"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:181
+msgid "Links to a page, and visits to its address in another language, lead to the page in its own language. When off, they lead to its translation in the language being viewed."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:182
+msgid "Remember the language of the visitor"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:182
+msgid "A cookie tells background requests of the page which language to use. Pages themselves do not depend on it."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:183
+msgid "Support code written for WPML"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:183
+msgid "Themes and plugins that call WPML functions keep working. Switch it off only when nothing uses them."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:184
+msgid "Support code written for Polylang"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:184
+msgid "Themes and plugins that call Polylang functions keep working. WPML functions then behave as Polylang offered them."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:185
+msgid "Separate ACF option pages for each language"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:185
+msgid "Each language keeps its own values of option pages, and an empty value shows the value shared by all languages."
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:186
+msgid "Delete the data together with the plugin"
+msgstr ""
+
+#: src/Admin/Screens/LanguagesScreen.php:186
+msgid "When off, languages, links between translations and translated texts survive deleting DockLingua. Posts and pages are never deleted."
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:40
+#: src/Migration/Polylang/Steps/MenusStep.php:32
+msgid "Menus"
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:52
+msgid "Menus in each language"
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:52
+msgid "Places of the theme show the menu of the current language. Without one, the original menu is shown with translated links."
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:55
+msgid "This site has no menus yet."
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:89
+msgid "This menu cannot be translated."
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:95
+msgid "The menus were linked."
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:100
+msgid "The menu was created. Check its links and titles."
+msgstr ""
+
+#. translators: 1: name of a menu, 2: name of a language.
+#: src/Admin/Screens/MenusScreen.php:127
+#, php-format
+msgid "Menu that translates %1$s into %2$s"
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:128
+msgid "New menu"
+msgstr ""
+
+#: src/Admin/Screens/MenusScreen.php:134
+msgid "Add translation"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:38
+msgid "Migration"
+msgstr ""
+
+#. translators: %s: name of a translation plugin.
+#: src/Admin/Screens/MigrationScreen.php:77
+#, php-format
+msgid "%s translates this site now"
+msgstr ""
+
+#. translators: %s: name of a translation plugin.
+#: src/Admin/Screens/MigrationScreen.php:79
+#, php-format
+msgid "This site still has data of %s"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:80
+msgid "Visitors see no change until you migrate. The migration copies the data below, checks that everything arrived, and only then switches the old plugins off."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:83
+msgid "The last migration stopped."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:97
+msgid "Continue the migration"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:98
+msgid "Migrate the data"
+msgstr ""
+
+#. translators: %d: number of plugins.
+#: src/Admin/Screens/MigrationScreen.php:100
+#, php-format
+msgid "Migrate and switch off %d plugin"
+msgid_plural "Migrate and switch off %d plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screens/MigrationScreen.php:102
+msgid "The old data stays in the database, so you can go back at any time."
+msgstr ""
+
+#. translators: %s: name of a translation plugin.
+#: src/Admin/Screens/MigrationScreen.php:111
+#, php-format
+msgid "DockLingua has replaced %s"
+msgstr ""
+
+#. translators: 1: number of plugins, 2: date and time.
+#: src/Admin/Screens/MigrationScreen.php:114
+#, php-format
+msgid "%1$d plugin was switched off on %2$s."
+msgid_plural "%1$d plugins were switched off on %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screens/MigrationScreen.php:118
+msgid "Check the site in every language. Then delete the old plugins: switched off, their files are still on the server, together with any security holes they have."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:122
+msgid "View the site"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:124
+msgid "Delete the old plugins"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:125
+msgid "Bring the old plugins back"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:139
+msgid "Migration in progress"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:140
+msgid "Keep this page open. If you close it, you can continue later."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:148
+msgid "Replaced plugins"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:148
+msgid "Plugins that will be switched off"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:166
+msgid "Active, will be switched off"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:167
+msgid "Switched off"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:168
+msgid "Already inactive"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:183
+msgid "Migrated data"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:183
+msgid "Data that will be migrated"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:184
+msgid "Data"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:185
+msgid "Records"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:186
+#: src/Admin/Screens/StringsScreen.php:85
+msgid "Status"
+msgstr ""
+
+#. translators: %s: number of records.
+#: src/Admin/Screens/MigrationScreen.php:200
+#, php-format
+msgid "%s without content, skipped"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:201
+#: assets/js/settings.js:89
+msgid "Copied"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:201
+#: assets/js/settings.js:93
+msgid "Waiting"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:210
+msgid "What is not migrated"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:224
+msgid "Start the migration?"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:225
+msgid "The data will be copied to DockLingua, which will start to translate the site."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:225
+msgid "After the data is copied, these plugins will be switched off and DockLingua will translate the site:"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:228
+msgid "Translations saved in DockLingua after the previous migration will be replaced. It is wise to have a fresh backup of the database."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:229
+msgid "It is wise to have a fresh backup of the database."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:231
+msgid "Start the migration"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:238
+msgid "Bring the old plugins back?"
+msgstr ""
+
+#. translators: %s: name of a translation plugin.
+#: src/Admin/Screens/MigrationScreen.php:240
+#, php-format
+msgid "%s will translate the site again and DockLingua will go on standby. Translations made after the migration stay in DockLingua only."
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:244
+msgid "Bring them back"
+msgstr ""
+
+#: src/Admin/Screens/MigrationScreen.php:266
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:40
+msgid "Texts"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:59
+msgid "Texts outside posts and pages"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:59
+msgid "Buttons, form labels, emails, settings and everything else that comes from the theme and plugins."
+msgstr ""
+
+#. translators: %s: number of texts.
+#: src/Admin/Screens/StringsScreen.php:62
+#, php-format
+msgid "%s text"
+msgid_plural "%s texts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screens/StringsScreen.php:64
+msgid "Pages of texts"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:74
+#: src/Admin/Screens/StringsScreen.php:86
+msgid "All"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:75
+msgid "Without a translation"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:76
+msgid "Original has changed"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:77
+msgid "Not finished"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:78
+msgid "Translated here"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:79
+msgid "Translated in a language file"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:83
+msgid "Text"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:84
+msgid "Translate into"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:86
+msgid "Source"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:87
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:110
+msgid "No texts match these filters."
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:118
+msgid "Original"
+msgstr ""
+
+#. translators: %s: name of a language.
+#: src/Admin/Screens/StringsScreen.php:120
+#, php-format
+msgid "Translation: %s"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:131
+msgid "Save"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:132
+msgid "The original has changed"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:143
+msgid "Find new texts"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:144
+msgid "After a change in the theme or a plugin, look for texts in its code to translate them here."
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:145
+msgid "Where to look"
+msgstr ""
+
+#: src/Admin/Screens/StringsScreen.php:152
+msgid "Find texts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:103
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:133
+msgid "DockLingua is on standby and does not change your site yet."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:135
+msgid "Open the setup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:142
+msgid "On standby"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:143
+msgid "Waiting for setup"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:144
+msgid "Translating this site"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:156
+msgid "DockLingua sections"
+msgstr ""
+
+#: src/Compat/Polylang/functions.php:248
+msgid "Empty Term."
+msgstr ""
+
+#: src/Compat/Polylang/PolylangRestFields.php:42
+msgid "Language of the content."
+msgstr ""
+
+#: src/Compat/Polylang/PolylangRestFields.php:52
+msgid "Translations of the content, by language."
+msgstr ""
+
+#: src/Compat/Polylang/PolylangSwitcher.php:181
+msgid "Choose a language"
+msgstr ""
+
+#: src/Integrations/Acf/AcfFields.php:154
+msgid "What happens with the value when a translation is saved."
+msgstr ""
+
+#: src/Integrations/Acf/AcfFields.php:160
+msgid "Copy from the original"
+msgstr ""
+
+#: src/Integrations/Acf/AcfFields.php:161
+msgid "Copy once, then translate"
+msgstr ""
+
+#: src/Integrations/Acf/AcfFields.php:162
+msgid "Leave alone"
+msgstr ""
+
+#: src/Integrations/WooCommerce/OrderLanguage.php:96
+msgid "Language of emails for this order"
+msgstr ""
+
+#: src/Integrations/WooCommerce/OrderLanguage.php:103
+msgid "Emails for the customer are sent in this language."
+msgstr ""
+
+#: src/Migration/AddonSource.php:72
+msgid "DockLingua does not know this add-on. It will be switched off with the others, and its own data will stay in the database."
+msgstr ""
+
+#: src/Migration/Loco/CustomTranslationsStep.php:41
+msgid "Texts translated in Loco Translate"
+msgstr ""
+
+#: src/Migration/Loco/CustomTranslationsStep.php:46
+msgid "Translations from wp-content/languages/loco, which WordPress reads only while Loco Translate is active, without those equal to the files of plugins and themes. Not copied: languages the site does not have, plural forms of languages that count differently from English, and plural forms of texts used by scripts. Files Loco Translate saved in other folders stay there and keep working."
+msgstr ""
+
+#: src/Migration/Loco/LocoAddon.php:26
+msgid "Translations of plugins and themes edited on the site."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:40
+msgid "The data of the old plugin is incomplete, so it cannot be migrated."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:41
+msgid "This site is already migrated. Starting again would replace the translations made since then."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:42
+msgid "The old plugins are active for the whole network. Activate them on each site separately, then migrate the sites one by one."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:120
+msgid "There is no finished migration to undo."
+msgstr ""
+
+#. translators: 1: kind of data, 2: number of copied records, 3: number of expected records.
+#: src/Migration/MigrationRunner.php:160
+#, php-format
+msgid "%1$s: only %2$d of %3$d records were copied. The old plugins are still active."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:200
+msgid "This translation plugin is not supported."
+msgstr ""
+
+#: src/Migration/MigrationRunner.php:211
+msgid "The migration is already running in another window."
+msgstr ""
+
+#: src/Migration/Polylang/Addons/AcfOptions.php:27
+msgid "Separate values of ACF option pages for each language."
+msgstr ""
+
+#: src/Migration/Polylang/Addons/Core.php:40
+msgid "Languages, translated content, menus, language URLs, string translations, hreflang tags and the language switcher."
+msgstr ""
+
+#: src/Migration/Polylang/Addons/Pro.php:30
+msgid "Everything Polylang does, plus translated URL slugs, shared slugs, field rules of ACF and languages hidden from visitors."
+msgstr ""
+
+#: src/Migration/Polylang/Addons/WooCommerce.php:32
+msgid "Translated products, shop pages, cart and checkout, shared stock, emails in the language of the order and texts of payment and shipping methods."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:54
+msgid "Polylang takes the language from subdomains, separate domains or the content alone. DockLingua puts the language in a directory, e.g. /en/, so the addresses of pages would change. Switch Polylang to directories first, or keep Polylang."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:58
+msgid "Polylang adds \"/language/\" before the language code in addresses. DockLingua does not, so the addresses of pages would change. Turn this off in Polylang first, or keep Polylang."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:74
+msgid "License keys and keys of the automatic translation service."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:75
+msgid "Translated biographies of authors."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:76
+msgid "Fallback languages and links between synchronized posts of Polylang Pro."
+msgstr ""
+
+#: src/Migration/Polylang/PolylangSource.php:77
+msgid "Translated slugs of archives, author and search pages, and of pagination."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/AcfOptionsStep.php:28
+msgid "Option pages of ACF"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/AcfOptionsStep.php:33
+msgid "Values of option pages stay saved per language; DockLingua shows the value of the current language and falls back to the common one."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ContentSettingsStep.php:53
+#: src/Migration/Wpml/Steps/ContentSettingsStep.php:50
+msgid "Translation settings"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ContentSettingsStep.php:58
+#: src/Migration/Wpml/Steps/ContentSettingsStep.php:55
+msgid "Which post types and taxonomies are translated, and what is kept in sync between translations."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ElementsStep.php:39
+#: src/Migration/Wpml/Steps/ElementsStep.php:49
+msgid "Posts, pages, products and media"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ElementsStep.php:39
+msgid "Categories, tags and attributes"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ElementsStep.php:45
+msgid "Language of each item and links between translations. The content itself stays where it is."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ElementsStep.php:46
+msgid "Language of each term and links between translations."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/LanguagesStep.php:35
+msgid "Languages with their order, names and locales, the default language and the URL format."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/MenusStep.php:37
+msgid "Language of each menu assigned to a theme location, and which menus translate each other."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/OptionStringsStep.php:39
+msgid "Translated settings"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/OptionStringsStep.php:44
+msgid "Site title, tagline, date formats and texts kept in the settings of plugins, such as SEO titles."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/OrderLanguagesStep.php:34
+msgid "Languages of orders"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/OrderLanguagesStep.php:39
+msgid "Used for emails sent to customers. Saved with each order."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/RemainingStringsStep.php:34
+msgid "Other texts"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/RemainingStringsStep.php:39
+msgid "Translations of texts of the theme and plugins that were not copied in the steps above."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ShopStringsStep.php:53
+msgid "Texts of the shop"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/ShopStringsStep.php:58
+msgid "Names and descriptions of payment and shipping methods, email subjects and headings, attribute names and texts of shop settings."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/SlugsStep.php:35
+msgid "Translated URL slugs"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/SlugsStep.php:40
+msgid "Translated bases of post types and taxonomies in URLs, and translated shop endpoints such as \"orders\"."
+msgstr ""
+
+#: src/Migration/Polylang/Steps/StringsStep.php:36
+msgid "Texts of plugins and widgets"
+msgstr ""
+
+#: src/Migration/Polylang/Steps/StringsStep.php:41
+msgid "Texts plugins registered for translation, and titles and texts of widgets."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/Core.php:38
+msgid "Languages, translated content, menus, language URLs, redirects, hreflang tags and the language switcher."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/CustomFields.php:23
+msgid "Translation rules for Advanced Custom Fields: copied, translated and shared fields, images and galleries, field labels."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/NinjaForms.php:23
+msgid "Translated labels, messages and emails of Ninja Forms."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/Seo.php:23
+msgid "Language versions of SEO titles and sitemaps. It only works together with Yoast SEO or Rank Math."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/StringTranslation.php:34
+msgid "Translations of theme, plugin, email and settings texts, and of URL slugs."
+msgstr ""
+
+#: src/Migration/Wpml/Addons/WooCommerce.php:28
+msgid "Translated shop pages, cart, stock shared by product translations, and emails in the language of the order."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/DuplicatesStep.php:25
+msgid "Linked copies"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/DuplicatesStep.php:30
+msgid "Translations that repeat the original and follow its changes until someone edits them."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ElementsStep.php:50
+msgid "Categories, tags and menus"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ElementsStep.php:51
+msgid "Comments"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ElementsStep.php:58
+msgid "Language of each item, links between translations and \"needs update\" marks. The content itself stays where it is."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ElementsStep.php:59
+msgid "Language of each term and menu, and links between translations."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ElementsStep.php:60
+msgid "Languages assigned to comments."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/FieldRulesStep.php:36
+msgid "Custom field rules"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/FieldRulesStep.php:41
+msgid "Which custom fields are translated, copied to translations or left alone."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/GeneratedFilesStep.php:43
+msgid "Texts found only in language files"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/GeneratedFilesStep.php:48
+msgid "Translations WPML no longer keeps in the database, but still shows on the site."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/LanguagesStep.php:37
+msgid "Active languages with their order, names and locales, the default language and the URL format."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/OptionStringsStep.php:23
+msgid "Translatable settings"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/OptionStringsStep.php:28
+msgid "List of plugin and theme settings whose texts are translated, e.g. email subjects and button labels."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/OrderLanguagesStep.php:26
+msgid "Languages of orders and bookings"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/OrderLanguagesStep.php:31
+msgid "Used for emails sent to customers. Stored with the orders, so nothing has to be moved."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ShopSettingsStep.php:27
+msgid "Shop settings"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/ShopSettingsStep.php:32
+msgid "Default product category in each language."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/StringsStep.php:31
+msgid "Interface texts"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/StringsStep.php:36
+msgid "Texts of the theme, plugins, forms, emails and settings, and URL slugs."
+msgstr ""
+
+#: src/Migration/Wpml/Steps/StringTranslationsStep.php:28
+msgid "Translations of interface texts"
+msgstr ""
+
+#: src/Migration/Wpml/Steps/StringTranslationsStep.php:33
+msgid "Translations with their status. Those identical to a language file are marked, so they do not slow the site down."
+msgstr ""
+
+#: src/Migration/Wpml/WpmlSource.php:54
+msgid "WPML takes the language from separate domains or from a URL parameter. DockLingua puts the language in a directory, e.g. /en/, so the addresses of pages would change. Switch WPML to directories first, or keep WPML."
+msgstr ""
+
+#: src/Migration/Wpml/WpmlSource.php:63
+msgid "History of translation jobs, translator accounts and statistics."
+msgstr ""
+
+#: src/Migration/Wpml/WpmlSource.php:64
+msgid "Keys and connections of the automatic translation service."
+msgstr ""
+
+#: src/Migration/Wpml/WpmlSource.php:65
+msgid "Caches, logs and generated language files."
+msgstr ""
+
+#: src/Migration/Wpml/WpmlSource.php:66
+msgid "Records of deleted posts and terms."
+msgstr ""
+
+#: src/Rest/StringsApi.php:68
+msgid "This text no longer exists."
+msgstr ""
+
+#: assets/js/settings.js:91
+msgid "Copying…"
+msgstr ""
+
+#. translators: 1: percentage, 2: kind of data.
+#: assets/js/settings.js:100
+#, js-format
+msgid "%1$d%% · %2$s"
+msgstr ""
+
+#: assets/js/settings.js:104
+msgid "Checking the data and switching the plugins off…"
+msgstr ""
+
+#: assets/js/settings.js:206
+msgid "Saving…"
+msgstr ""
+
+#: assets/js/settings.js:214
+msgid "Saved"
+msgstr ""
+
+#: assets/js/settings.js:229
+msgid "Looking for texts…"
+msgstr ""
+
+#. translators: %d: number of texts.
+#: assets/js/settings.js:237
+#, js-format
+msgid "New texts found: %d. Filter by “Without a translation” to see them."
+msgstr ""
